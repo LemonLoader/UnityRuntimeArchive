@@ -607,11 +607,11 @@
       "libraries_source": "linux",
       "verified_against_bepinex": true,
       "sha256": {
-        "libraries.zip": "ee5512c42b788a818b16c38a5c236693d65d9ddd859fecab69b8ffaaf4abe25e",
-        "android-arm64-v8a.zip": "d061e919e12ced4cb9d186bbb3184d4d7a1101d41503fdf322f747eb2e8f9c48",
-        "android-armeabi-v7a.zip": "5d5ada8c525ceda63e4a287583be1454ecbe91d287a7fb65456a8cf7b586cbc9",
-        "android-x86.zip": "d2dbff87139ed844c30fee605b90e84fd23f1ad402b8ae7aeb2cf39bcbcd40f5",
-        "android-x86_64.zip": "6bf9e013790ec9c33f1e13bbf29c976aa18b31f84d844c00c3edc6cfe4e03f5b"
+        "libraries.zip": "74ea2d9b622625e39e52822ddcf1faac0899edf8f6da1ae159c4a0fb461362f0",
+        "android-arm64-v8a.zip": "99a2aa376a8ca0e8981cb0cf3138fe9830bcf4b452ea85a931d47cfb68321013",
+        "android-armeabi-v7a.zip": "d54d32e1f661f850396a0d27e23f209b56ae7c2227ef5413ed8b024fa316deda",
+        "android-x86.zip": "2728436814cc2563a4eb01f1f8ccb66e05b8b22fe39d0af6c02338c2e7f367be",
+        "android-x86_64.zip": "71034d55481c956cd252f48ba9b60bf962218a7db21f670e00f838b15704defa"
       }
     },
     "2020.3.15f1": {

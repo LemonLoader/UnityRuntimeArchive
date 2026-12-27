@@ -1,5 +1,960 @@
 {
-  "versions": {},
+  "versions": {
+    "5.1.0f3": {
+      "libraries": true,
+      "android": [],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "ca4aa2e6c2ee4cf8a2f004fb2be123c6bf6580cf26bd346343e19bfef7e37cfc"
+      }
+    },
+    "5.2.0f1": {
+      "libraries": true,
+      "android": [],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "4725a6b53c44e0e6f4e789776c21ac5e5176bdae63ea487c748d6df9fa9a87de"
+      }
+    },
+    "5.2.0f2": {
+      "libraries": true,
+      "android": [],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "8421baa2435686f509b9fc7be1c57b080b3bb1f8a3eeea3e0cc1cbb8cf58654f"
+      }
+    },
+    "5.2.0f3": {
+      "libraries": true,
+      "android": [],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "43d5fe4160aeed4b761dca82d213b1dabc03e2338507ffb142c503a974688b20"
+      }
+    },
+    "5.3.0f1": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "9f9fa3538d46103396af40080b2af18198a33fed2c536de837d39368bf02b473",
+        "android-armeabi-v7a.zip": "2d8deb8fae554659a9df6a7c4b6088409440dcb3503d5bcfb5240d88224187ac",
+        "android-x86.zip": "4883f1eb3622440d7a35abb7135dc125bf8440d5aaaf67b18633d3c4ec92fef6"
+      }
+    },
+    "5.3.0f2": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "7593d91f77e386b9e953b4f664673dfff41fcf13fdb0149462a3ec1ab7e29c93",
+        "android-armeabi-v7a.zip": "496800d9a85461edc84c34e1e713a0de40e7f0b6a13a11ac8f08f70e23d30bb3",
+        "android-x86.zip": "ea4f5d4d9f4fd42a7a6caa538944642edf0661fca08ffcdcdf7c58fe8f48827c"
+      }
+    },
+    "5.3.0f4": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "474619ed73f5177a7d0094f285bef608793b61e441140326852a2c239b7060dc",
+        "android-armeabi-v7a.zip": "6f54e5f7db179d61153969505f7adaca95b4f0625d8a0fac298893e70acf830b",
+        "android-x86.zip": "554b81f83c89b8789f6e5e005576a59b2973f6ffbb251e6a473f9b3c3e7b5c0b"
+      }
+    },
+    "5.4.0f1": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "c59147e30e9a26e4a7dd0d2f4166d1aa0f318ac43c9b2af66c7ba0192c7c1907",
+        "android-armeabi-v7a.zip": "d152ac22b88ab8127258601f8566437bdb89fcc1ff68ceac78fc422f74232ce0",
+        "android-x86.zip": "bcb93d7e0e11f4f784c885e68bdaa312b6c440fab93200a078ba73b9a03f0606"
+      }
+    },
+    "5.4.0f2": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "1da1da763cce3fc35d793798f77245c6e25645f256b29bfa07eda18e2df95ec5",
+        "android-armeabi-v7a.zip": "b952f953736bb797f97ab669ec9b583862e267d79c2572f9025aebe1a584809b",
+        "android-x86.zip": "7a352005ddc1a2eab65113a14845866c39c0db6cf2cba93c24a1682e9d0f188a"
+      }
+    },
+    "5.4.0f3": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "25bb70b1305ed0cbb9ce474733da7000fb166a7da6e31de134e8c5e8cf092d4f",
+        "android-armeabi-v7a.zip": "ebb704bfcc3c70d49b8d63e3cb847d1dbec349425be9b668043454f4e773bf9b",
+        "android-x86.zip": "33c99a76a87d99e79f86230a6196e6d675dc181328b62f075bd30225cff0a5e0"
+      }
+    },
+    "5.5.0f1": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "d94451ad95ef11db28d74ea3a4658d2e8d1f3340b8e5e000a547a9580c0521c0",
+        "android-armeabi-v7a.zip": "da91fc0d140f9ac884b46a2d9883f6c33b69de4a57386ad96d1978c16faa916c",
+        "android-x86.zip": "8130725a0bd5fb361abb794ea743b532ac0c5dfa3b3589a17539463c56c28049"
+      }
+    },
+    "5.5.0f2": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "31704627dd8628611e827bd5c24ed98638e16c85a07731b24f850129589919f3",
+        "android-armeabi-v7a.zip": "d747a9dc3b5baf05ff861d4b55c5ec465d741c40676b381d050497e913096a38",
+        "android-x86.zip": "2d7c0a9fd0a3973ba8ea534e88e29a3acb2db111c631431f39bb9460727e0454"
+      }
+    },
+    "5.5.0f3": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "7887d604d86ce098c84826072404127645dfd48e92079ab0c9e80eef74a0b9ff",
+        "android-armeabi-v7a.zip": "d5d53190e205ad709e6b48aaffa514101f7eccd41cdf1e65a481f38f74223581",
+        "android-x86.zip": "67e9b50f95be1312620051ecbe91ead67c8ae82f86cf97f0230888df8c297240"
+      }
+    },
+    "5.6.0f1": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "f071c02921ebe96d09573814b8f078e1658d34e2aae03293c469adce943c9a95",
+        "android-armeabi-v7a.zip": "01d83914e23afc9c9cc0a24da56a876d14ae7b6311e23ddb006ddd429cca6be7",
+        "android-x86.zip": "2364296f0c036f989faff6f3d8e183094a0778c02f7639d9960e0e80519cdc1d"
+      }
+    },
+    "5.6.0f2": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "9c8ba2ed496e581dba09dbd9e808cf122804492be11ee281b4e91e55c5d4cb68",
+        "android-armeabi-v7a.zip": "e30d7d2165ccfc09dff4d852ffb8799adc3157756f9992931bb931e2ccf937fa",
+        "android-x86.zip": "77a47a8f037f670ea843f78cd0b4679e4c71a10e852b61484a1e2e9f0e21a7f9"
+      }
+    },
+    "5.6.0f3": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "c5e0af5a21c484dd14a6d42e495d4d217b1e8e23bb0c559d9bc01bdf62293795",
+        "android-armeabi-v7a.zip": "2348d4d4309e62c5c5da135f8229958d193c202ca6c53fd5a80baf2ad4cb3687",
+        "android-x86.zip": "7a37882b4edd8032890fba5238725cf96ecea4285a90b5ac37f556a354514171"
+      }
+    },
+    "2017.1.0f1": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "c78ae18a867212013b78af7c1a2578d3ff6eed18aadeee2caf92cc6f7eb4b1fd",
+        "android-armeabi-v7a.zip": "751a599a7e7af480146870ced159b9daa06abc462721e1ac65f96673f607afa3",
+        "android-x86.zip": "d37c45da3ecc44d2727108dd477f2ba727e475eb10ea513db2f7626620631eae"
+      }
+    },
+    "2017.1.0f2": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "bf25ae911070d6282fa7e9e2d20bf03f7fa3ea134b3cb4f3d365ccbd7d26558d",
+        "android-armeabi-v7a.zip": "a7f58fc299831acf273e941c0d9f6b651c2b019ca49660372c5e0889387c6afc",
+        "android-x86.zip": "c37cca2afdb5f729966e9f797466d3ca213fcbd898477fd542c3dd2d0196fdd3"
+      }
+    },
+    "2017.1.0f3": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "7cd7c60a241a1fe205b23a26c73e9607a88442211aff2aeaeb47d84dd3fb2b97",
+        "android-armeabi-v7a.zip": "39ddcb49618937e45e923bd5387a3d3704848900893559a49ce2240d702d57f8",
+        "android-x86.zip": "0632c9c7bad5f074f837e58863d8700d83368668ff3bdbf45c1b12a49287cfcb"
+      }
+    },
+    "2017.2.0f1": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "915eaec1f8f6753491f9814fd2511c2f878ef7918dd1f1e4e2baeb9596eb8ed8",
+        "android-armeabi-v7a.zip": "6b08b36598ca1e88b1c91a9568f0b5b634572b10062fe98c042b1b39270b0310",
+        "android-x86.zip": "93629c5f094997ca4c3319ddc631daf933535e16162d0e277c9179aefb50ed01"
+      }
+    },
+    "2017.2.0f2": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "a4b32cde9ad5bb67df11f7e7f14b804e0a70f7210aacd33c8711d111f1af8f71",
+        "android-armeabi-v7a.zip": "6d7490af6678659f37542a47ec2dda6517f3b0df2d6decfba2230d61c36f2fba",
+        "android-x86.zip": "7a884f0532b42ede3636b6fbb74cb98f2a05fe827215d4b288bb1bd2d8991cf1"
+      }
+    },
+    "2017.2.0f3": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "4bccf6648a9e4b028ec9f25fa32a65501f595cf059e922b8f96cb0f644f5838c",
+        "android-armeabi-v7a.zip": "04223fe7988fc642fd23db194038dc4380a0d1807830335c7daaf938b6a5d8d7",
+        "android-x86.zip": "76cedcbb13714f383fec67b8365e2c5049ac2c1eb6cc71a7bf956bcf9727b95c"
+      }
+    },
+    "2017.3.0f1": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "834a78ea71c1c56f4b5be89795ae01c1de602941dd1ed4c022ac5f11284e5a26",
+        "android-armeabi-v7a.zip": "7a5e1bc33ce4f709890da0e6fc7a434e7fba076e16f9359259bb1ef7d99d452d",
+        "android-x86.zip": "e21d764b3ccfe5c5b3199deaafe9dc20a836c0f678d14fad19e7f45aa17286d6"
+      }
+    },
+    "2017.3.0f2": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "d13f1361ad280f8ac3c41ef099afd0c8389baade16f78821ec3bbdf3f99e654f",
+        "android-armeabi-v7a.zip": "6bf88804e668aac946d309aa308598124a0e4e7cdb79e8d3d175842d7e3d5618",
+        "android-x86.zip": "297b36372ca881ed1bb43d33cce54deb5c9dc56eb23959aff88a815d689b575b"
+      }
+    },
+    "2017.3.0f3": {
+      "libraries": true,
+      "android": [
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "d13f1361ad280f8ac3c41ef099afd0c8389baade16f78821ec3bbdf3f99e654f",
+        "android-armeabi-v7a.zip": "341707be2765a517fbc6bc9de3328daa5aa1621aefc1cd4dd8bb59b924635da5",
+        "android-x86.zip": "2fbf23aeb5c74e3613a7ed32d0ebce480a33687b5764639812aa3d61b2309016"
+      }
+    },
+    "2017.4.20f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "f8c7bd73fbab0c994050ac35ce73116dafeaad09380cba44ecb83516feca6c78",
+        "android-arm64-v8a.zip": "d142416b7aedd3658531af1c7e797cfa3cb9a586d21c0243132aa3e892a10de2",
+        "android-armeabi-v7a.zip": "fc166001522b8fad038c46e695e5de240a515bdda2098eb7bef7efe15a1d88d9",
+        "android-x86.zip": "56e0d6e2765b7f970bdfa63d67e617c8e937b3f752f20bd1863337853ea8a073"
+      }
+    },
+    "2017.4.20f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "f8c7bd73fbab0c994050ac35ce73116dafeaad09380cba44ecb83516feca6c78",
+        "android-arm64-v8a.zip": "ce2afd121d23617d8bd96eb94e270617ce06aa73c3bfa6a0de117690f4a6e0e7",
+        "android-armeabi-v7a.zip": "3cb4ea6cb0ed4f7f67bb4afaab9a0341af62c675d3e00ecbca982af9272cb5ef",
+        "android-x86.zip": "0f6ef1660b0064828092417a085cfad1e57f9c5d8c388cd7a84f79bf902ff772"
+      }
+    },
+    "2018.1.0f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "9ec6a29462ad9bc688cc7dd843da62898f1cf586e1e99ae099677638e334e735",
+        "android-arm64-v8a.zip": "053c0dadb98afe9e512628bf10d2ec99ed40fbf8db8876878323c6bb1a5a29bf",
+        "android-armeabi-v7a.zip": "5f76b470cabf54e0f14566f8b9c6ef9f8b91a75a655f3d72497ed0d695bdacd4",
+        "android-x86.zip": "2f3b0bb5ec6b425fbf7013d641716230f60dd855b1ea3b40c280b5014707d18d"
+      }
+    },
+    "2018.1.0f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "a62c3938c8b38f3310338a4126c1a5b83eba89eee80a3924c3887f1e2549f385",
+        "android-arm64-v8a.zip": "9543bd6208f3d895779e34ccbadfd795e2c61eec43902c09daec8e165fca5f5f",
+        "android-armeabi-v7a.zip": "aeb4a473202d8f0d4da88880b542dacacf6e5ab251d7f4498b0b6716b6942e93",
+        "android-x86.zip": "2f4eb5be20301d8dbf144ecc6d105934644a08578f55eaafcefa50003159c0db"
+      }
+    },
+    "2018.1.9f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "68992b443714f2d4e13ea4ae4ec709054323f024ffabbe7aebdce22e4e9a8351",
+        "android-arm64-v8a.zip": "f4e1c4662ad2c1a03911662c9a8a82b7c6d27fbd62541155d9b4b4bf991c6a43",
+        "android-armeabi-v7a.zip": "829c17c6a09d3595062837a71c438b44242984c233a54447ac83eb0dc44c6c12",
+        "android-x86.zip": "22433f693b79dd9c0ac590fad5967b775f815f52beb8cf13317ccd1ec9e606f9"
+      }
+    },
+    "2018.1.9f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "68992b443714f2d4e13ea4ae4ec709054323f024ffabbe7aebdce22e4e9a8351",
+        "android-arm64-v8a.zip": "d27d33687839d548a5ffaf587fdbbb9ab40deea071ba618a2993e4c49dcfc878",
+        "android-armeabi-v7a.zip": "accf1bcebcfd91bf5dcb17a2b4a8266689a8efc5689097fbd9bea29425cb1997",
+        "android-x86.zip": "0f95c5a840e87123f8db9f40c879cd4f18990430e64c5b069f66f10b34bd1662"
+      }
+    },
+    "2018.2.0f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "0375e0f6caf7ae4c8cc25d4f6311adc4a089c1210dd7e089697a32fc1d0033d0",
+        "android-arm64-v8a.zip": "346acd3bbf848e0507281e478805f07e6b8a9c87a6c1269307e2f2ff07f18ba4",
+        "android-armeabi-v7a.zip": "b21e0ae5892c83548b3af95ac8b3da1d42e741a4f79bdb496b0a3ee96076b9f1",
+        "android-x86.zip": "c56a5334f5d5a8fbad1350ad6429f342896fadac5363c33d0984f0555a946428"
+      }
+    },
+    "2018.2.0f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "458c809469cae982cd74b91d6a6231db2b2b89c4c00f31915b3228b684d05e32",
+        "android-arm64-v8a.zip": "fbb0974e95031cac3d7a11a66cf72476d4c64c6538a0457eaee34d54c39b7560",
+        "android-armeabi-v7a.zip": "0ab77a81e2291e81fdbce6d1d7bc2fc6c6d7e7a8a6b3a7982737f25d53474b67",
+        "android-x86.zip": "47e033f634a3f7585b791de5654dbbf71def41133e2682c91ee76197518c6821"
+      }
+    },
+    "2018.3.0f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "418921aecaa6e78b9fc7c266f6e7d0104227160be741a568238932b4db8980a2",
+        "android-arm64-v8a.zip": "5725c29818ebfd24276dce8a010791edc76e835946acfec96bf0f561329adcba",
+        "android-armeabi-v7a.zip": "990b259374ca674c6f2649191c70df039b5b3f25445939d5b159580426d58c6e",
+        "android-x86.zip": "37def71e9a9df7f9640a73a38e997811f2c33422a40742a167c5fe1f45d0b225"
+      }
+    },
+    "2018.3.0f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "418921aecaa6e78b9fc7c266f6e7d0104227160be741a568238932b4db8980a2",
+        "android-arm64-v8a.zip": "b5ce5320d11f6921a5fc069af0c5a305efe5a0b780c0c9eda4ce6f8a8297d149",
+        "android-armeabi-v7a.zip": "9d89860eb5282b946e35053854fb43057b99aab0451d2bb3f7410bda2ba9c306",
+        "android-x86.zip": "a414d2542b4930574e86a3891be3e03c28784ad499da15dbd7f9d678c252e50e"
+      }
+    },
+    "2019.1.0f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "4e13d60961a8566cda302ab3f4f70b40b35f4900d1c76afafb434e69de77a9f3",
+        "android-arm64-v8a.zip": "463e5ff8eb1c3ac65586393384487a37824e513e928354d84b07aab3e8bec0fd",
+        "android-armeabi-v7a.zip": "32e3bb30d7a0697d27235b134b917d4770c4d6b47dffc219c1267017e352480c",
+        "android-x86.zip": "cfc4e4a87e33453f421e87c30aeff2a2995a5ce48c9d2f29b37bfd7bd32ea322"
+      }
+    },
+    "2019.1.0f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "4e13d60961a8566cda302ab3f4f70b40b35f4900d1c76afafb434e69de77a9f3",
+        "android-arm64-v8a.zip": "5a4cd88cd30b74b4abe6d311ac56fccb2052cf7ffb8ade98815c857a1a0ea115",
+        "android-armeabi-v7a.zip": "ab6cd1b9c858d133b9eb5bf35b369764d4f567976c1a23e923d52dbda0c948cf",
+        "android-x86.zip": "31fb01be0eacbc091d6bd05552811d330c6d1733684ccb12b5738be5f7373abf"
+      }
+    },
+    "2019.3.0f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "dab2d9a88a422d5dd95270457fc80d8a4f0e5d284f8759518fb4e8b85f1c3fbb",
+        "android-arm64-v8a.zip": "9b1cff867f53ce44d3c4d292868b37697ff638cbaadedf40010a00cb7926439a",
+        "android-armeabi-v7a.zip": "22659f287447c9130d7763203bebe87a2a71133940c5211700bacccd4b10826c"
+      }
+    },
+    "2019.3.0f3": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "42dbcff478789d6349b712ecfabaf3e896bcd69a7c49e931b3d014f372627550",
+        "android-arm64-v8a.zip": "20247ad3c06b08d77b03f3eae668510945ea6cf8c24341077cc5be3024de4697",
+        "android-armeabi-v7a.zip": "e973342d90f5feea7dc3157f9133036f1f60766211d2feafaeb913b32eb4c060"
+      }
+    },
+    "2019.3.0f5": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "d1a1bc77cfdd02b7d6f0d2f0f986b46865cb86963d8b72f330ee6d675ec64ffe",
+        "android-arm64-v8a.zip": "c16f0098f3596b0a812f9e6a6936764818a2b3a8dca1ebf0213ccc1ae83a35b5",
+        "android-armeabi-v7a.zip": "f8f4c3221e7a3374309dcc942a80e3db53ecd779460b7ce803b66e979d941348"
+      }
+    },
+    "2019.3.0f6": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "0f6487c32207340a59240a577db3ccd044f3cf24bb0efe3ce1da4aedc1a24f7e",
+        "android-arm64-v8a.zip": "6d636080d2a3710c7fb3ac6ede203a495086ffe0ad01834171cd14ee46fb839a",
+        "android-armeabi-v7a.zip": "4fc7081391a3292c56a45a89ca86ddef757b84270cbe902131627f05123995b6"
+      }
+    },
+    "2019.4.41f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "ee5512c42b788a818b16c38a5c236693d65d9ddd859fecab69b8ffaaf4abe25e",
+        "android-arm64-v8a.zip": "977b2cf4dbbda727ce6b62d166635460be5da1c6935a3dae57e5b8655fd6cd10",
+        "android-armeabi-v7a.zip": "10a0e8d8157faac5031bb12c0267b39404eaa55817d49ba5429a50ede226e31f",
+        "android-x86.zip": "c40b281a2e9258c8fab1cd095c9a02c9c5e5f1371cd7d82b054993288d66d7ae",
+        "android-x86_64.zip": "446a37b3761769462ff15d540b470ba937b39f4cdad80c334ac196905436809d"
+      }
+    },
+    "2019.4.41f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "ee5512c42b788a818b16c38a5c236693d65d9ddd859fecab69b8ffaaf4abe25e",
+        "android-arm64-v8a.zip": "d061e919e12ced4cb9d186bbb3184d4d7a1101d41503fdf322f747eb2e8f9c48",
+        "android-armeabi-v7a.zip": "5d5ada8c525ceda63e4a287583be1454ecbe91d287a7fb65456a8cf7b586cbc9",
+        "android-x86.zip": "d2dbff87139ed844c30fee605b90e84fd23f1ad402b8ae7aeb2cf39bcbcd40f5",
+        "android-x86_64.zip": "6bf9e013790ec9c33f1e13bbf29c976aa18b31f84d844c00c3edc6cfe4e03f5b"
+      }
+    },
+    "2020.3.15f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "00aafd0d718c8d4c1b19e50ca65b9734bc18a034982409842f9af28668c29acb",
+        "android-arm64-v8a.zip": "b791b970088f738fa932ca06d631d76b544baddb19f96e52696cc7d3953d4a27",
+        "android-armeabi-v7a.zip": "219a18f098a152bb66403e1d78f9576ee203e645bf6a0e1571d31580cd8aa422"
+      }
+    },
+    "2020.3.15f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "libraries_source": "windows",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "00aafd0d718c8d4c1b19e50ca65b9734bc18a034982409842f9af28668c29acb",
+        "android-arm64-v8a.zip": "61b402bdc71f2d08b8417770ddbd16e82a3e60e5111d398e84d7097b7a10e229",
+        "android-armeabi-v7a.zip": "75d832f8223825f69e16d81e9930f0513fd35c098abbf1dd6c20312860442e32"
+      }
+    },
+    "2021.3.45f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "fe6d913ba7633a019a833e3246c03a1bd03a32c2a00da6dc7e9d99d703520ca4",
+        "android-arm64-v8a.zip": "a6ef2356dd571d78162599119fc3beb0e1bb6023eb14c4e88f6665b76d4b705c",
+        "android-armeabi-v7a.zip": "5b5bd2b389afce2157f8cec26d0a5aa3c30ec9842a397174320150d725f890f6",
+        "android-x86.zip": "6217c6001fac23d9bcb3ba72e8afadb9586e12baf8ddda550fa0e69c7418da58",
+        "android-x86_64.zip": "e071952e947e7037a008278577bdc419326f4a9433eac55693657d6f34ea2948"
+      }
+    },
+    "2021.3.45f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "fe6d913ba7633a019a833e3246c03a1bd03a32c2a00da6dc7e9d99d703520ca4",
+        "android-arm64-v8a.zip": "793742da525156684d5f78c87a6f928c1aa503e09db6dd7b6e63b77a722f8ad3",
+        "android-armeabi-v7a.zip": "2ff741ae7834ca2efd802571a6863ce02a600918268a40f86a7501134fb8f5b1",
+        "android-x86.zip": "97d9f3407e3de65506fb03abc4290ec735dc638ef752bbec3d2a3b98b7c7742d",
+        "android-x86_64.zip": "01b7573ca24c766ba2ff689c6172a4ad941940e2420ddd9680753793b0682ab5"
+      }
+    },
+    "2022.3.62f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "6237983122e402b1a22d2bfed1af2c3ccbbd2fbc52075a33dead5a22f0c38266",
+        "android-arm64-v8a.zip": "849eccf999cf4915c3e65e9a1cc99458975e36a3cd71a3f23d5d5083c41c559c",
+        "android-armeabi-v7a.zip": "861cec29b90e9c58b1e506222450bbcffef80a1e6c49a017035fbc1f02e2feba",
+        "android-armv9.zip": "d8c926fd9f14a432c86dda4fb8ca769962dcbadec4f46c33bb3e54803e0ceb8f",
+        "android-x86.zip": "73ae49c883dc6266664d5ff53a37110cc2577795a6c8ba619ca6bc391a0af9b5",
+        "android-x86_64.zip": "23658ed4ec6672983bee3533c26f1ad70f41a3d3f76ff843ad0989a6585101ba"
+      }
+    },
+    "2022.3.62f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "6237983122e402b1a22d2bfed1af2c3ccbbd2fbc52075a33dead5a22f0c38266",
+        "android-arm64-v8a.zip": "f4782b5db9284508b7d82d1a54c8b50a790a4c54139cd16639bd8221380f24da",
+        "android-armeabi-v7a.zip": "0f866aaa2478734dda31d9c3b449051122d6a2ae958dcfe2977da68c3aec31ea",
+        "android-armv9.zip": "cd213da533b4f51c6d445ba935eede6e8cf6b730e64c0adf4b8ed84ff8647fd0",
+        "android-x86.zip": "d9c9f7d9e45487532a4a38cd535072f19cfe766a06963717b3ec7623dfedb96b",
+        "android-x86_64.zip": "2c1312175c8b18c83d4d87c62c99492a0edd014e4139b23b74607eabc54a798a"
+      }
+    },
+    "2022.3.62f3": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "6237983122e402b1a22d2bfed1af2c3ccbbd2fbc52075a33dead5a22f0c38266",
+        "android-arm64-v8a.zip": "4e9165c03d6e8b0c69d0fbdbebd9d5537d8452262d6d631c246bb64ce727e4cd",
+        "android-armeabi-v7a.zip": "d68fbfded6963f5553b8d53980845f9986ec8c93ff987d132b5048d3d304cd40",
+        "android-armv9.zip": "6ef00b9f685aa32b51937c93f55c15a04f4cdfff0746ae58ae4211ab94b0d220",
+        "android-x86.zip": "31113331d7ad6ff33c195f962363eda685ce13e0498202048153758ecc91b739",
+        "android-x86_64.zip": "974fb6f472eab69f5e09679f6863aba8a0a34825b8614a37a76583d0349f60cb"
+      }
+    },
+    "6000.0.58f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "63551cbf25471ea01a36d1cc90a794c001cd55704e8c5c3fb739284f0c59e8af",
+        "android-arm64-v8a.zip": "1f4912eccca7ffd5ae6a2acca6996f3b62aceea231c87b86ecfc61d453e483f4",
+        "android-armeabi-v7a.zip": "33833dd3654e34a6716bf0e8aa15009a1aaf159fb6792249eb03c362ce68085b",
+        "android-armv9.zip": "1c4f8bd2ed10bf44e411e60d3a6216cb0dbb02a46810b98fae448ef0b4f939eb",
+        "android-x86_64.zip": "5b702475a10ae20b96249ff4b5674451f2eddce4e3a21beffe4cbf74764f3675"
+      }
+    },
+    "6000.0.58f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "63551cbf25471ea01a36d1cc90a794c001cd55704e8c5c3fb739284f0c59e8af",
+        "android-arm64-v8a.zip": "02146dcd5e391e469743983235431ed74e8005707cdbd2a570ae13c79944e7ae",
+        "android-armeabi-v7a.zip": "9a59234c3a57916ecf72f9a3d9a4e7e7fe69cbe2f41b761aaed5ed551579b794",
+        "android-armv9.zip": "ea14bdb3eb81b8662301ffd6c2ccfe6014d3c1c7d46f840a6900bbb89670b808",
+        "android-x86_64.zip": "868c8148f7476e2c1e60254a2a2c50ec64c236fac440d09ce322778718b9e6f7"
+      }
+    },
+    "6000.0.66f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "491e296272d09fb820f5892aa0532899082bbdac79e62e1068163f69fa729708",
+        "android-arm64-v8a.zip": "8ed048e2dba1db3ce3d6b88a8d0145dc10c84db14148ba401336df1bdd1bce8a",
+        "android-armeabi-v7a.zip": "2b6ef116d90a2515e8d24dcf96e97860bd56b1cb70f1cabdaaf4591db1ef31de",
+        "android-armv9.zip": "b5a9bbef49c9e268dc200d6c122e7db4a972885783ea1843f7674287bf08c363",
+        "android-x86_64.zip": "4fad5a40aa0b4a1b3bf342bc3105dcc332b0ccd6d6983381a557544ce460aa43"
+      }
+    },
+    "6000.0.66f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "491e296272d09fb820f5892aa0532899082bbdac79e62e1068163f69fa729708",
+        "android-arm64-v8a.zip": "b64d05392c46606a20540ddf1bb5335055a14e3735536e2a40dfb14a829b3431",
+        "android-armeabi-v7a.zip": "47c80c0969c2249b41e89082c2e02bca3a1883d377842d1100fa234777568839",
+        "android-armv9.zip": "1193fae269706e99291b9fd8b020ba06a12895cebc2c3167bad60b69e1dfa8b9",
+        "android-x86_64.zip": "44cc8370fdc42941697bf5a228c4cfdfd4528169d204496dba7993288d761920"
+      }
+    },
+    "6000.0.85f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "bbd5c864c050bd143cae8d20473ac534a17eab5255ee376e8c8c13427d1a807e",
+        "android-arm64-v8a.zip": "b784b54f90b7206d9d95e31c910817558a18e133ffc4b2788691ae0a48d3fa64",
+        "android-armeabi-v7a.zip": "c2850196d85e6e1dafdedbc12b27d10fc8a2d2343fc7ed916595c65d8e90e367",
+        "android-armv9.zip": "8faab5c2f7806e5c9ba297ac5f605adc1269c76366fd97915c489ede6268dd23",
+        "android-x86_64.zip": "7601c0429b7097dc3afeef619cddb7dd46c5a99f717c9fcb993f2648bd7e6578"
+      }
+    },
+    "6000.0.85f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "bbd5c864c050bd143cae8d20473ac534a17eab5255ee376e8c8c13427d1a807e",
+        "android-arm64-v8a.zip": "b987e7ceb582b369569b3821ca271eea49be5a79b1532d8c67e46bac8278b499",
+        "android-armeabi-v7a.zip": "66ad2272643dd7fe31306798f8335b5c010dfc7b43d56422325c59b69d455507",
+        "android-armv9.zip": "8be69a6095f3a5e4bf77e8d9396d5a3c1cc02bd4b8f377b5154abe9fbd2974cd",
+        "android-x86_64.zip": "ef79814b9c85980c249aa32947aa35b9ddad5c11d8b8656542d84e8e735f95f7"
+      }
+    },
+    "6000.2.6f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "4580cf5eafa8c9a5c3df594b47c1c81590495f6f45393e6256566a00f52b5b2a",
+        "android-arm64-v8a.zip": "9cb41f07c9be5d2edd57af927f53da635d525b1bafc2b5088203bb28e8dc73d2",
+        "android-armeabi-v7a.zip": "f0ff2704c439767212090a40b2311cc1d4908535ee1460420796fcf72f49430b",
+        "android-armv9.zip": "3cf9491806f825d9e4997068bc5d11e71a05c830aa177fe24b821d0bf29e71b3",
+        "android-x86_64.zip": "eb615f6e2d731f6903edf4ad3b637a68609f2ddbff497982fe74c2e012c20df3"
+      }
+    },
+    "6000.2.6f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "4580cf5eafa8c9a5c3df594b47c1c81590495f6f45393e6256566a00f52b5b2a",
+        "android-arm64-v8a.zip": "0c1b559a9c54d22acc96f71e8d88ce95eb29588c7e148ef8219ebc93da8044c8",
+        "android-armeabi-v7a.zip": "4bd5871495bf6a9c5d411bbc5801a88a16f80aa17c3a8cc8779752f7e69e1d89",
+        "android-armv9.zip": "5c2c2472aa03b2cfe5d1663b9e57e2c381f37936828142b08f06c567fd4d5a3d",
+        "android-x86_64.zip": "dd5c950d5223d6d0bedd670d75e53d781b9e9a5d8251f7c4a61bdc1117bc33f2"
+      }
+    },
+    "6000.3.5f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "c0bc29585f7010f0ead2f2825ce7baa7b2e4f81cf701555e732947013abf3016",
+        "android-arm64-v8a.zip": "060c09fb37d0cd1a65ce513e12f2b00e5a02db840f67999e8422b2a078441ddc",
+        "android-armeabi-v7a.zip": "bdd9fcab30aee8e4780aeb4b21105b1d41a8a3336e697b8d477cbeba2a8f26e5",
+        "android-armv9.zip": "4d978a24c3602ab2000090ab24c1e9b31451f1a4ddc459d262819967b6a3c7af",
+        "android-x86_64.zip": "863ceadb6e55644d14645b39545e90ac0be703b55fdc98e8a4a50b3813d552c2"
+      }
+    },
+    "6000.3.5f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "c0bc29585f7010f0ead2f2825ce7baa7b2e4f81cf701555e732947013abf3016",
+        "android-arm64-v8a.zip": "75a2743ac0bcfb3d86f4546174026465cf8c5c9be8e1154b352a7dadd603a21a",
+        "android-armeabi-v7a.zip": "1037bad0cb417c5d9eb7417c0b9aad64a703e941888244811a7200aad86dbc28",
+        "android-armv9.zip": "b6bf3fb688e257c380df188887d8d9771c0499975ee4ea1842aa22a800e029af",
+        "android-x86_64.zip": "acc028664a5a729bd1d391b6d78334ae70e617561e6c5873057ca4eb1f9a438e"
+      }
+    },
+    "6000.3.27f1": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "c093a0bcfa800d8c368f066841e5d93809367d1b54bc3724262ea513277b375c",
+        "android-arm64-v8a.zip": "8f13019a2882f993c66ee7111543c12e563a8b92bd8e9d4473d62c3c09365380",
+        "android-armeabi-v7a.zip": "4d9c1c899aac240e9a712be24b6c62bc8da20a4a899e30324f648ec1511e994d",
+        "android-armv9.zip": "78b852c922448e3c8bf88ef8de01847eaa70af97fd2cab97aac61954f004a622",
+        "android-x86_64.zip": "17457cb6f4a2f2b325a19adf606d6f25c3f45c396025d2e38a7078f9832ae70f"
+      }
+    },
+    "6000.3.27f2": {
+      "libraries": true,
+      "android": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "armv9",
+        "x86_64"
+      ],
+      "libraries_source": "linux",
+      "verified_against_bepinex": true,
+      "sha256": {
+        "libraries.zip": "c093a0bcfa800d8c368f066841e5d93809367d1b54bc3724262ea513277b375c",
+        "android-arm64-v8a.zip": "6671dc85cddd900f480cd8d4570b286a0439a8b652f89c86a0f63ed902f7a437",
+        "android-armeabi-v7a.zip": "92a2eaa8c72bb2cd2f7572e4a63a8fabb9c4b8284c0b2ef7e9aca19ec321b3ae",
+        "android-armv9.zip": "96e3cf3de523076104e5768fb453cc9b22857c860b5882dfbcce1408e8cd0ece",
+        "android-x86_64.zip": "bc62f742a181d33836ea2a6c59678b1f9dbb5fc78f0995f887e72de37fcea675"
+      }
+    }
+  },
   "skipped": {
     "5.1.0b3": "Unity release API lists no downloads",
     "5.1.0b4": "Unity release API lists no downloads",

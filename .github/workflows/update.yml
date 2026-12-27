@@ -1,0 +1,56 @@
+name: Check for new Unity versions
+
+on:
+  schedule:
+    - cron: "17 5 */3 * *"   # every 3 days, 05:17 UTC
+  workflow_dispatch:
+    inputs:
+      versions:
+        description: "Space-separated versions to (re)build. Empty = whatever is missing."
+        required: false
+        default: ""
+
+permissions:
+  contents: write   # releases + index.json commit
+
+concurrency:
+  group: update-archive
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install 7-Zip and elfutils
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q 7zip elfutils
+          (command -v 7z || command -v 7zz) && eu-unstrip --version | head -1
+
+      - name: Build and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSIONS: ${{ inputs.versions }}
+        run: |
+          # word splitting of $VERSIONS is intended
+          python -u tools/update.py build --max 25 $VERSIONS
+
+      - name: Commit index.json
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          if git diff --cached --quiet; then
+            echo "index.json unchanged"
+          else
+            git commit -m "Update index.json"
+            git push
+          fi

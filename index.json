@@ -1,0 +1,11 @@
+{
+  "versions": {},
+  "skipped": {
+    "5.1.0b3": "Unity release API lists no downloads",
+    "5.1.0b4": "Unity release API lists no downloads",
+    "5.1.0b5": "Unity release API lists no downloads",
+    "5.1.0b6": "Unity release API lists no downloads",
+    "5.1.0f1": "Unity release API lists no downloads",
+    "5.1.0f2": "Unity release API lists no downloads"
+  }
+}
